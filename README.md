@@ -1,6 +1,6 @@
 <!-- HEADER BANNER -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0D1117&height=220&section=header&text=HuyHoangIT&fontSize=75&fontAlignY=38&animation=fadeIn&fontColor=38BDF8&desc=Full-Stack%20Web%20|%20Mobile%20|%20Real-time%20%26%20AI&descAlignY=62&descSize=18&descColor=E2E8F0" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:0891B2&height=220&section=header&text=HuyHoangIT&fontSize=75&fontAlignY=38&animation=fadeIn&fontColor=E2E8F0&desc=Full-Stack%20Web%20-%20Mobile%20-%20Real-time%20AI&descAlignY=62&descSize=18&descColor=38BDF8" width="100%" />
 
   <br />
 
@@ -79,5 +79,5 @@
 
 <!-- FOOTER BANNER -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0D1117&height=100&section=footer" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0891B2,100:0D1117&height=100&section=footer" width="100%" />
 </div>
