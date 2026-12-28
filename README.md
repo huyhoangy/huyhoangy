@@ -1,9 +1,11 @@
 <!-- HEADER BANNER -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:112240,100:0891B2&height=220&section=header&text=HuyHoangIT&fontSize=72&fontAlignY=38&animation=fadeIn&fontColor=E2E8F0&desc=Full-Stack%20Web%20%E2%80%A2%20Mobile%20%E2%80%A2%20Real-time%20%26%20AI&descAlignY=62&descSize=18&descColor=38BDF8" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0D1117&height=220&section=header&text=HuyHoangIT&fontSize=75&fontAlignY=38&animation=fadeIn&fontColor=38BDF8&desc=Full-Stack%20Web%20|%20Mobile%20|%20Real-time%20%26%20AI&descAlignY=62&descSize=18&descColor=E2E8F0" width="100%" />
+
+  <br />
 
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Xin+ch%C3%A0o%2C+m%C3%ACnh+l%C3%A0+Ph%E1%BA%A1m+Nguy%E1%BB%85n+Huy+Ho%C3%A0ng+%F0%9F%91%8B;Software+Developer+%7C+Full-Stack+%26+Mobile;Building+scalable+APIs%2C+real-time+apps+%26+CV+tools" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Xin+chao%2C+minh+la+Pham+Nguyen+Huy+Hoang;Software+Developer+%7C+Full-Stack+%26+Mobile;Building+scalable+APIs%2C+real-time+apps+%26+CV+tools" alt="Typing SVG" />
   </a>
 
   <p>
@@ -53,8 +55,20 @@
 ### 📊 Thống kê GitHub
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=huyhoangy&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8" alt="GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=huyhoangy&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8" alt="Top Languages" />
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=huyhoangy&theme=tokyonight" alt="GitHub Stats" />
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=huyhoangy&theme=tokyonight" alt="Top Languages" />
+</div>
+
+<br />
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com/?user=huyhoangy&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" alt="GitHub Streak" />
+</div>
+
+<br />
+
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=huyhoangy&theme=tokyonight" width="96%" alt="Profile Details" />
 </div>
 
 <br />
@@ -63,13 +77,7 @@
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=huyhoangy&bg_color=0D1117&color=94A3B8&line=38BDF8&point=E2E8F0&area=true&area_color=0891B2&hide_border=true" width="96%" alt="Activity Graph" />
 </div>
 
-<br />
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=huyhoangy&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6&margin-w=12" alt="GitHub Trophies" />
-</div>
-
 <!-- FOOTER BANNER -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0891B2,50:112240,100:0D1117&height=110&section=footer" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0D1117&height=100&section=footer" width="100%" />
 </div>
