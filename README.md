@@ -3,58 +3,77 @@
 
 <br>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=30&pause=1000&color=00FFFF&center=true&vCenter=true&width=600&lines=Xin+chào,+mình+là+Huy+Hoàng+👋;HuyHoangIT;Software+Developer;Node.js+|;Node.js+|+Java+|;Node.js+|+Java+|+Dart" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=1000&color=00FFFF&center=true&vCenter=true&width=680&lines=Xin+chào,+mình+là+Huy+Hoàng+👋;HuyHoangIT+|+Software+Developer;Full-Stack+Web+%26+Mobile+Developer;JavaScript+|+Java+|+C%23+|+Dart+|+Python" alt="Typing SVG" />
 </div>
 
 ---
 
 <table width="100%">
 <tr valign="top">
-<td width="60%">
+<td width="55%">
 
 <h3>🌟 Giới thiệu</h3>
-<p>Mình là <strong>Huy Hoàng</strong>, một Lập trình viên đam mê công nghệ và định hướng phát triển chuyên sâu về hệ thống phần mềm. Với nền tảng vững chắc về lập trình hướng đối tượng và xây dựng ứng dụng, mình có khả năng đảm nhận quy trình phát triển phần mềm, từ thiết kế kiến trúc, logic đến triển khai.</p>
+<p>Mình là <strong>Phạm Nguyễn Huy Hoàng</strong>, một Lập trình viên đam mê công nghệ với định hướng phát triển toàn diện từ <strong>Full-Stack Web</strong>, <strong>Mobile App</strong> đến các hệ thống thời gian thực và ứng dụng tích hợp AI/Computer Vision. Mình có thể đảm nhận trọn vẹn quy trình từ thiết kế cơ sở dữ liệu, xây dựng REST API, phát triển giao diện đến đóng gói và triển khai bằng Docker.</p>
 
 <h3>🔷 Kỹ năng chuyên sâu:</h3>
 <ul>
-<li><strong>Backend & Hệ thống:</strong> Phát triển logic phía máy chủ mạnh mẽ, hiệu quả và dễ mở rộng.</li>
-<li><strong>Phát triển Ứng dụng:</strong> Thiết kế và phát triển ứng dụng di động/đa nền tảng mượt mà.</li>
-<li><strong>Database:</strong> Thiết kế cơ sở dữ liệu và truy vấn tối ưu, tích hợp dữ liệu thời gian thực.</li>
-<li><strong>Cloud & Deployment:</strong> Làm quen và triển khai dịch vụ trên nền tảng đám mây.</li>
+<li><strong>Backend & API:</strong> Xây dựng RESTful API bảo mật (JWT), ORM và kiến trúc hệ thống với <strong>Node.js (Express)</strong>, <strong>Java (Spring Boot)</strong>, <strong>C# (ASP.NET)</strong> và <strong>FastAPI</strong>.</li>
+<li><strong>Frontend & Mobile:</strong> Phát triển giao diện Web hiện đại với <strong>React + Vite</strong> và ứng dụng di động đa nền tảng với <strong>Flutter (Dart)</strong>.</li>
+<li><strong>Real-time & Networking:</strong> Xây dựng ứng dụng chat, game online và công cụ mạng với <strong>TCP/Multicast Socket</strong> và <strong>Firebase Firestore/FCM</strong>.</li>
+<li><strong>AI / Computer Vision:</strong> Xử lý video và nhận diện tư thế thời gian thực với <strong>Python, OpenCV & MediaPipe</strong>.</li>
+<li><strong>Database & Deployment:</strong> Thiết kế truy vấn tối ưu trên <strong>SQL Server, PostgreSQL, Firestore</strong>; đóng gói và triển khai với <strong>Docker, Vercel, Azure</strong>.</li>
 </ul>
 
 <h3>🌱 Hiện tại mình đang tập trung:</h3>
 <ul>
-<li>Nâng cao kiến trúc hệ thống, Clean Architecture.</li>
-<li>Tối ưu hóa hiệu năng ứng dụng thời gian thực (Real-time App).</li>
+<li>Nâng cao kiến trúc hệ thống (Clean Architecture, Microservices).</li>
+<li>Tối ưu hóa hiệu năng ứng dụng thời gian thực (Real-time App) và tích hợp AI vào sản phẩm thực tế.</li>
 </ul>
 
 <h3>📭 Liên hệ:</h3>
-<p>Email: <a href="mailto:email-cua-ban@gmail.com">hoanghuy091105@gmail.com</a></p>
+<p>📧 Email: <a href="mailto:hoanghuy091105@gmail.com">hoanghuy091105@gmail.com</a></p>
 
 </td>
-<td width="40%">
+<td width="45%">
 
 <h3>🛠️ Công Nghệ</h3>
 
 <p>💻 <strong>Ngôn ngữ lập trình</strong></p>
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+<img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" />
 <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
 
 <br><br>
 
-<p>⚙️ <strong>Công cụ & Nền tảng</strong></p>
-<img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
-<img src="https://img.shields.io/badge/Azure-0089D6?style=for-the-badge&logo=microsoftazure&logoColor=white" />
-<img src="https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white" />
+<p>🚀 <strong>Framework & Thư viện</strong></p>
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+<img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" />
+<img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
+<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
+<img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" />
+<img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" />
+<img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
+<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
+<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" />
 
 <br><br>
 
 <p>🛢️ <strong>Cơ sở dữ liệu</strong></p>
 <img src="https://img.shields.io/badge/SQL_Server-CC292B?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
+<img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
+<img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
 
-<br><br><br>
+<br><br>
+
+<p>⚙️ <strong>Công cụ & Triển khai</strong></p>
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />
+<img src="https://img.shields.io/badge/Azure-0089D6?style=for-the-badge&logo=microsoftazure&logoColor=white" />
+<img src="https://img.shields.io/badge/Git-E44C30?style=for-the-badge&logo=git&logoColor=white" />
+
+<br><br>
 <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/code.gif" width="100%">
 
 </td>
